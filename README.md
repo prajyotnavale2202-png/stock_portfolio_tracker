@@ -25,6 +25,7 @@ python main.py
 
 Author
 
-Pritam Jadhav
+Prajyot Navale
+
 
 BCA Student
